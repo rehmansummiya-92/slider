@@ -1,0 +1,48 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="jquery-3.7.1.min.js"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick.min.css" integrity="sha512-yHknP1/AwR+yx26cB1y0cjvQUMvEa2PFzt1c9LlS4pRQ5NOTZFWbhBig+X9G9eYW/8m0/4OXNx8pxJ6z57x0dw==" crossorigin="anonymous" referrerpolicy="no-referrer" />    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick-theme.min.css" integrity="sha512-17EgCFERpgZKcm0j0fEq1YCJuyAWdz9KUtv1EjVuaOz8pDnh/0nZxmU6BBXwaaxqoi9PQXnRWqlcDB027hgv9A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick.min.js"></script>
+
+   
+      <style>
+
+        .slider div img{
+            width: 100%;
+            border-radius: 10px;
+            height: 700px;
+        }
+      </style>
+</head>
+<body>
+    <div class="slider">
+        <div data-aos="fade-down-left">
+            <img src="pexels-atik-sajal-2158557344-35457154.jpg" alt="#">
+        </div>
+        <div data-aos="fade-down-left">
+            <img src="pexels-brunocervera-35392792.jpg" alt="#">
+        </div>
+        <div data-aos="fade-down-left">
+            <img src="pexels-ham-chitnupong-2157335295-35228125.jpg" alt="#">
+        </div>
+        </div>
+    <script>
+        $(document).ready(function(){
+            $('.slider').slick({
+                autoplay:true,
+                slidesToShow: 1,
+                dots: true,
+
+            });
+				
+        }
+    )
+    AOS.init();
+    </script>
+    
+</body>
+</html>
